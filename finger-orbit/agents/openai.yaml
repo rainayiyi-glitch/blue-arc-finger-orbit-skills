@@ -1,0 +1,4 @@
+interface:
+  display_name: "指尖环绕相册"
+  short_description: "跟踪口播里的绕圈手势，让精修照片沿指尖方向旋转并自然经过手指后方"
+  default_prompt: "用 $finger-orbit，把这组精修照放在我手指绕圈的地方，跟着手转。"
